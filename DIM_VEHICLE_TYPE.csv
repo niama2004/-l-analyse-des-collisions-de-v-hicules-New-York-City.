@@ -1,0 +1,21 @@
+vehicle_type_id,vehicle_type,vehicle_size,vehicle_category,is_commercial
+1,AMBULANCE,Heavy,Emergency,True
+2,BICYCLE,Light,Two-Wheeler,False
+3,BOX TRUCK,Heavy,Heavy Vehicle,False
+4,BUS,Heavy,Heavy Vehicle,False
+5,E-BIKE,Light,Two-Wheeler,False
+6,FIRE TRUCK,Heavy,Emergency,True
+7,FLATBED TRUCK,Heavy,Heavy Vehicle,False
+8,GARBAGE TRUCK,Heavy,Heavy Vehicle,False
+9,MOPED,Light,Two-Wheeler,False
+10,MOTORCYCLE,Light,Two-Wheeler,False
+11,OTHER,Unknown,Other,False
+12,PICK-UP TRUCK,Medium,Light Vehicle,False
+13,SCOOTER,Light,Two-Wheeler,False
+14,SEDAN,Light,Light Vehicle,False
+15,SUV,Medium,Light Vehicle,False
+16,TAXI,Medium,Commercial,True
+17,TRACTOR-TRAILER,Heavy,Heavy Vehicle,False
+18,TRUCK (OTHER),Heavy,Heavy Vehicle,False
+19,UNKNOWN,Unknown,Unknown,False
+20,VAN,Medium,Light Vehicle,False

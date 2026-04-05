@@ -1,0 +1,47 @@
+factor_id,factor_description,factor_category,severity_level,is_preventable
+1,ACCELERATOR DEFECTIVE,Vehicle Condition,Medium,True
+2,AGGRESSIVE DRIVING/ROAD RAGE,Driver Behavior,High,True
+3,ALCOHOL INVOLVEMENT,Driver Behavior,High,True
+4,ANIMALS ACTION,Environment,Low,False
+5,BACKING UNSAFELY,Driver Behavior,Medium,True
+6,BRAKES DEFECTIVE,Vehicle Condition,Medium,True
+7,CELL PHONE (HAND-HELD),Driver Behavior,Medium,True
+8,DRIVER INATTENTION/DISTRACTION,Driver Behavior,Medium,True
+9,DRIVER INEXPERIENCE,Driver Behavior,Medium,True
+10,DRIVERLESS/RUNAWAY VEHICLE,Vehicle Condition,High,False
+11,DRUGS (ILLEGAL),Driver Behavior,High,True
+12,FAILURE TO KEEP RIGHT,Driver Behavior,Medium,True
+13,FAILURE TO YIELD RIGHT-OF-WAY,Driver Behavior,Medium,True
+14,FATIGUED/DROWSY,Driver Behavior,Medium,True
+15,FELL ASLEEP,Driver Behavior,Medium,True
+16,FOLLOWING TOO CLOSELY,Driver Behavior,Medium,True
+17,GLARE,Environment,Low,False
+18,ILLNES,Driver Behavior,Medium,False
+19,LANE MARKING IMPROPER/INADEQUATE,Infrastructure,Low,False
+20,LOST CONSCIOUSNESS,Vehicle Condition,Medium,False
+21,OBSTRUCTION/DEBRIS,Infrastructure,Low,False
+22,OTHER LIGHTING DEFECTS,Infrastructure,Low,False
+23,OTHER VEHICULAR,Vehicle Condition,Medium,False
+24,OUTSIDE CAR DISTRACTION,Driver Behavior,Medium,True
+25,OVERSIZED VEHICLE,Vehicle Condition,Medium,False
+26,PASSENGER DISTRACTION,Driver Behavior,Medium,True
+27,PASSING OR LANE USAGE IMPROPER,Driver Behavior,Medium,True
+28,PASSING TOO CLOSELY,Driver Behavior,Medium,True
+29,PAVEMENT DEFECTIVE,Vehicle Condition,Medium,True
+30,PAVEMENT SLIPPERY,Environment,Low,False
+31,PEDESTRIAN/BICYCLIST/OTHER PEDESTRIAN ERROR/CONFUSION,Driver Behavior,Medium,True
+32,PHYSICAL DISABILITY,Vehicle Condition,Medium,False
+33,REACTION TO UNINVOLVED VEHICLE,Driver Behavior,Medium,True
+34,STEERING FAILURE,Vehicle Condition,Medium,True
+35,TINTED WINDOWS,Environment,Low,False
+36,TIRE FAILURE/INADEQUATE,Vehicle Condition,Medium,True
+37,TOW HITCH DEFECTIVE,Vehicle Condition,Medium,True
+38,TRAFFIC CONTROL DEVICE IMPROPER/NON-WORKING,Driver Behavior,Medium,True
+39,TRAFFIC CONTROL DISREGARDED,Driver Behavior,Medium,True
+40,TURNING IMPROPERLY,Driver Behavior,Medium,True
+41,UNSAFE LANE CHANGING,Driver Behavior,Medium,True
+42,UNSAFE SPEED,Driver Behavior,High,True
+43,USING ON BOARD NAVIGATION DEVICE,Environment,Low,False
+44,Unspecified,Other,Low,False
+45,VIEW OBSTRUCTED/LIMITED,Environment,Low,False
+46,WINDSHIELD INADEQUATE,Environment,Low,False
